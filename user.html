@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Joglo Wisata</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+
+    background-image:url('assets/orange-background.webp');
+
+    background-size:cover;
+    background-position:center;
+
+    background-repeat:no-repeat;
+}
+
+/* NAVBAR */
+
+header{
+
+    width:100%;
+
+    background:#4b1f1f;
+
+    padding:15px 20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-bottom-left-radius:20px;
+
+    border-bottom-right-radius:20px;
+}
+
+.logo-area{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+}
+
+.logo-area img{
+
+    width:50px;
+}
+
+.logo-text{
+
+    color:rgb(7, 7, 7);
+
+    font-size:30px;
+
+    font-weight:bold;
+}
+
+.menu{
+
+    display:flex;
+
+    gap:10px;
+}
+
+.menu a{
+
+    text-decoration:none;
+
+    background:yellow;
+
+    color:black;
+
+    padding:10px 18px;
+
+    border-radius:20px;
+
+    font-weight:bold;
+
+    font-size:14px;
+}
+
+/* WELCOME */
+
+.welcome{
+
+    width:90%;
+
+    margin:20px auto;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+.welcome img{
+
+    width:80px;
+}
+
+.welcome p{
+
+    color:black;
+
+    font-size:15px;
+
+    font-weight:bold;
+}
+
+/* BANNER */
+
+.banner{
+
+    width:90%;
+
+    margin:auto;
+}
+
+.banner img{
+
+    width:100%;
+
+    border-radius:10px;
+}
+
+/* CARD */
+
+.card-container{
+
+    width:90%;
+
+    margin:30px auto;
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:25px;
+}
+
+.card{
+
+    width:220px;
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    padding-bottom:15px;
+}
+
+.card img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+}
+
+.card h3{
+
+    margin-top:10px;
+
+    font-size:22px;
+}
+
+.card p{
+
+    font-size:20px;
+}
+
+.card button{
+
+    margin-top:10px;
+
+    background:#ffb347;
+
+    border:none;
+
+    color:white;
+
+    padding:10px 25px;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    font-size:16px;
+}
+
+/* RIWAYAT */
+
+.riwayat{
+
+    width:85%;
+
+    background:white;
+
+    margin:40px auto;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    text-align:center;
+}
+
+.riwayat h2{
+
+    padding:20px;
+
+    font-size:30px;
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+th{
+
+    border-top:2px solid black;
+
+    border-bottom:2px solid black;
+
+    padding:15px;
+
+    font-size:18px;
+}
+
+td{
+
+    padding:15px;
+
+    font-size:18px;
+}
+
+.pesan{
+
+    text-align:center;
+
+    margin-top:30px;
+}
+
+.pesan button{
+
+    background:red;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 80px;
+
+    border-radius:30px;
+
+    font-size:25px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+
+    width:100%;
+
+    background:#d35400;
+
+    color:white;
+
+    text-align:center;
+
+    padding:15px;
+
+    margin-top:40px;
+
+    font-size:14px;
+
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+    <div class="logo-area">
+
+        <!-- GANTI LOGO -->
+        <img src="assets/logo.jpg">
+
+        <div class="logo-text">
+            JOGLO WISATA
+        </div>
+
+    </div>
+
+    <div class="menu">
+
+        <a href="#">PROFIL</a>
+
+        <a href="#">RIWAYAT PERJALANAN</a>
+
+        <a href="login.html">LOGOUT</a>
+
+    </div>
+
+</header>
+
+<!-- WELCOME -->
+
+<div class="welcome">
+
+    <!-- GANTI FOTO -->
+    <img src="assets/logo.jpg">
+
+    <p>
+        Halo, Alfa Rezi! Siap menjelajah dunia hari ini?
+        Temukan destinasi impianmu dan buat momen perjalanan
+        yang tak terlupakan bersama Wisata.
+    </p>
+
+</div>
+
+<!-- BANNER -->
+
+<div class="banner">
+
+    <!-- GANTI BANNER -->
+    <img src="assets/header.png">
+
+</div>
+
+<!-- CARD -->
+
+<div class="card-container">
+
+    <div class="card">
+
+        <img src="assets/Paket-Wisata-Bali.jpg">
+
+        <h3>paket wisata bali</h3>
+
+        <p>harga : 1.000.000</p>
+
+        <button onclick="booking('Bali')">
+            booking
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <img src="assets/Paket-Wisata-Bandung.jpg">
+
+        <h3>paket wisata bandung</h3>
+
+        <p>harga : 1.000.000</p>
+
+        <button onclick="booking('Bandung')">
+            booking
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <img src="assets/Paket-Wisata-Jogja.jpg">
+
+        <h3>paket wisata jogja</h3>
+
+        <p>harga : 1.000.000</p>
+
+        <button onclick="booking('Jogja')">
+            booking
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <img src="assets/Paket-Wisata-Lombok.jpg">
+
+        <h3>paket wisata lombok</h3>
+
+        <p>harga : 1.000.000</p>
+
+        <button onclick="booking('Lombok')">
+            booking
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <img src="assets/Paket-Wisata-Bromo.jpg">
+
+        <h3>paket wisata bromo</h3>
+
+        <p>harga : 1.000.000</p>
+
+        <button onclick="booking('Bromo')">
+            booking
+        </button>
+
+    </div>
+
+</div>
+
+<!-- RIWAYAT -->
+
+<div class="riwayat">
+
+    <h2>RIWAYAT PERJALANAN</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>NO</th>
+
+                <th>NAMA</th>
+
+                <th>PAKET WISATA</th>
+
+                <th>TANGGAL</th>
+
+                <th>JUMLAH</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="isiRiwayat">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<!-- PESAN -->
+
+<div class="pesan">
+
+    <button>PESAN</button>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+    © UKK 2026 - UKK JOGLO WISATA <br>
+    SMK DINAMIKA PEMBANGUNAN 2 JAKARTA
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function booking(namaPaket){
+
+    let riwayat =
+    JSON.parse(localStorage.getItem("riwayat")) || [];
+
+    riwayat.push({
+
+        nama:"User",
+
+        paket:namaPaket,
+
+        tanggal:new Date().toLocaleDateString(),
+
+        jumlah:1
+
+    });
+
+    localStorage.setItem(
+        "riwayat",
+        JSON.stringify(riwayat)
+    );
+
+    tampilRiwayat();
+
+    alert("Booking berhasil!");
+
+}
+
+function tampilRiwayat(){
+
+    let data =
+    JSON.parse(localStorage.getItem("riwayat")) || [];
+
+    let tabel =
+    document.getElementById("isiRiwayat");
+
+    tabel.innerHTML = "";
+
+    data.forEach((item,index)=>{
+
+        tabel.innerHTML += `
+
+        <tr>
+
+            <td>${index+1}</td>
+
+            <td>${item.nama}</td>
+
+            <td>${item.paket}</td>
+
+            <td>${item.tanggal}</td>
+
+            <td>${item.jumlah}</td>
+
+        </tr>
+
+        `;
+
+    });
+
+}
+
+tampilRiwayat();
+
+</script>
+
+</body>
+</html>

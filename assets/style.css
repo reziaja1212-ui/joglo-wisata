@@ -1,0 +1,31 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.bg-dua {
+    background-color: rgb(182, 136, 44);
+}
+
+.bg-satu {
+    background-color: rgb(238, 162, 10);
+}
+
+.bg-tiga {
+    background-color: rgb(220, 115, 17);
+}
+
+.header-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.rounded-circle-logopt-img {
+    width: 30px;
+    height: auto;
+    display: -moz-grid-line;
+}
+
+.bg-dua {
+    background-color: rgb(218, 150, 14);
+}
